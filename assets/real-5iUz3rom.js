@@ -1,4 +1,4 @@
-import{A as e,B as t,C as n,D as r,E as i,F as a,I as o,L as s,M as c,N as l,O as u,P as d,R as f,S as p,T as m,V as h,_ as g,a as _,b as v,c as y,d as b,f as x,g as S,h as C,i as w,j as T,k as E,l as D,m as O,n as k,o as ee,p as A,r as j,s as M,t as N,u as te,v as P,w as F,x as ne,y as I,z as L}from"./demo-CHMYA_6P.js";var R=`
+import{A as e,B as t,C as n,D as r,E as i,F as a,I as o,L as s,M as c,N as l,O as u,P as d,R as f,S as p,T as m,V as h,_ as g,a as _,b as v,c as y,d as b,f as x,g as S,h as C,i as w,j as T,k as E,l as D,m as O,n as k,o as ee,p as A,r as j,s as M,t as N,u as te,v as P,w as F,x as ne,y as I,z as L}from"./demo-g6bC7PQO.js";var R=`
 varying vec3 fP;
 varying vec3 fN;
 float fa(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }`;function z(e,t,n,r,i){return e.onBeforeCompile=e=>{Object.assign(e.uniforms,t),e.vertexShader=e.vertexShader.replace(`#include <common>`,`#include <common>
