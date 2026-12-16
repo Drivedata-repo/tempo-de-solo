@@ -1,0 +1,1 @@
+var e=[`[agora]`,`[atualizado]`,`[giros]`,`[noHorario]`,`[pontualidade]`,`[atraso]`,`[conexoes]`,`[custo]`,`[evitavel]`,`[comDecisao]`,`[tolerancia]`,`[custoConexao]`],t=[[1040,`2026-12-16T10:56:58Z`,133,92,.6917293233082706,1572,582,1396350,323930,55,15,680]],n={columns:e,rows:t};export{e as columns,n as default,t as rows};

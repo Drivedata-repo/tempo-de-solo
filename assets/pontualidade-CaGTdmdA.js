@@ -1,0 +1,1 @@
+var e=[`[hora]`,`[saidas]`,`[atrasadas]`],t=[[14,2,2],[15,14,7],[16,19,4],[17,19,7],[18,20,5],[19,22,6],[20,18,2],[21,22,8],[22,18,4]],n={columns:e,rows:t};export{e as columns,n as default,t as rows};

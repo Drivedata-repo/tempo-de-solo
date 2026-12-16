@@ -1,0 +1,1 @@
+var e=[`[acao]`,`[ordem]`,`[bit]`,`[reducao]`,`[custo]`],t=[[`limpeza`,1,1,45,560],[`tanque`,2,2,40,780],[`bagagem`,3,4,40,900],[`portas`,4,8,30,1350]],n={columns:e,rows:t};export{e as columns,n as default,t as rows};

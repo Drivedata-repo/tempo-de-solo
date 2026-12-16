@@ -1,0 +1,1 @@
+var e=[`[cia]`,`[giros]`,`[noHorario]`,`[pontualidade]`,`[evitavel]`],t=[[`Aerolume`,38,28,.7368421052631579,70590],[`Costazul`,45,34,.7555555555555555,116530],[`Nortada`,50,30,.6,136810]],n={columns:e,rows:t};export{e as columns,n as default,t as rows};
